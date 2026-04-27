@@ -766,7 +766,7 @@ select.form-control { cursor: pointer; }
   .card-grid { grid-template-columns: repeat(2, 1fr); }
   .form-row { flex-direction: row; }
   .form-row .form-group { flex: 1; }
-  .slide img { height: 360px; }
+  .slide img { height: 300px; }
 }
 
 /* ============================================================
@@ -793,7 +793,7 @@ select.form-control { cursor: pointer; }
   .footer-brand { flex: 2; min-width: 200px; }
   .footer-col { flex: 1; min-width: 140px; }
 
-  .slide img { height: 480px; }
+  .slide img { height: 400px; }
   .page-banner img { height: 300px; }
 
   .footer-bottom { flex-direction: row; justify-content: space-between; }
