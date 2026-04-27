@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Official website of Macon County, North Carolina. Find government services, departments, public safety, and community resources for residents and visitors.">
+  <meta name="keywords" content="Macon County, North Carolina, Franklin NC, county government, public services, residents">
+  <meta name="author" content="Filiz Van Zandt, JS Web Designs">
+  <meta property="og:title" content="Macon County, North Carolina — Official Website">
+  <meta property="og:description" content="Serving the citizens of Macon County, NC since 1828.">
+  <title>Macon County, North Carolina — Official Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+    <!--
+  Photo Credits (Pexels - Free License):
+  waterfall.jpg — Beth Fitzpatrick / Pexels
+  mountain-sunset.jpg — Ken Jacobsen / Pexels
+  government-building.jpg — Andretti Brown / Pexels
+  park-trail.jpg — Brotman Photography / Pexels
+-->
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="alert-bar" role="alert">
+    ⚠️ Macon County offices will be closed Monday, May 26 in observance of Memorial Day. &nbsp;<a href="government.html">View office hours</a>
+  </div>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <img src="images/seal.png" alt="Macon County Seal, established 1828" class="header-seal">
+      <div class="header-text">
+        <a href="index.html" class="header-title">Macon County, North Carolina</a>
+        <p class="header-subtitle">Franklin • Highlands • Nantahala • Otto</p>
+        <a href="tel:+18283497509" class="header-phone">(828) 349-7509</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu" role="menubar">
+        <li class="has-dropdown" role="none">
+          <a href="government.html" role="menuitem" aria-haspopup="true">Your Government</a>
+          <ul class="dropdown" aria-label="Your Government submenu">
+            <li><a href="government.html#commissioners">Board of Commissioners</a></li>
+            <li><a href="government.html#manager">County Manager</a></li>
+            <li><a href="government.html#clerk">County Clerk</a></li>
+            <li><a href="government.html#budget">Budget &amp; Finance</a></li>
+            <li><a href="government.html#elections">Elections &amp; Voting</a></li>
+            <li><a href="government.html#attorney">County Attorney</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown" role="none">
+          <a href="agencies.html" role="menuitem" aria-haspopup="true">County Agencies</a>
+          <ul class="dropdown" aria-label="County Agencies submenu">
+            <li><a href="agencies.html#health">Health Department</a></li>
+            <li><a href="agencies.html#social">Social Services</a></li>
+            <li><a href="agencies.html#deeds">Register of Deeds</a></li>
+            <li><a href="agencies.html#tax">Tax Administration</a></li>
+            <li><a href="agencies.html#planning">Planning &amp; Development</a></li>
+            <li><a href="agencies.html#animal">Animal Services</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown" role="none">
+          <a href="#!" role="menuitem" aria-haspopup="true">Online Services</a>
+          <ul class="dropdown" aria-label="Public Safety submenu">
+            <li><a href="public-safety.html#sheriff">Sheriff's Office</a></li>
+            <li><a href="public-safety.html#emergency">Emergency Management</a></li>
+            <li><a href="public-safety.html#fire">Fire Services</a></li>
+            <li><a href="public-safety.html#ems">EMS / Emergency Medical</a></li>
+            <li><a href="public-safety.html#911">911 Communications</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown" role="none">
+          <a href="#" role="menuitem" aria-haspopup="true">Online Services</a>
+          <ul class="dropdown" aria-label="Online Services submenu">
+            <li><a href="#">Pay Taxes Online</a></li>
+            <li><a href="#">Forms &amp; Documents</a></li>
+            <li><a href="#">GIS Maps</a></li>
+            <li><a href="#">Job Opportunities</a></li>
+            <li><a href="#">Public Notices</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown" role="none">
+          <a href="residents.html" role="menuitem" aria-haspopup="true">For Residents</a>
+          <ul class="dropdown" aria-label="For Residents submenu">
+            <li><a href="residents.html#parks">Parks &amp; Recreation</a></li>
+            <li><a href="residents.html#libraries">Libraries</a></li>
+            <li><a href="residents.html#senior">Senior Services</a></li>
+            <li><a href="residents.html#waste">Solid Waste &amp; Recycling</a></li>
+            <li><a href="residents.html#community">Community Resources</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown" role="none">
+          <a href="#" role="menuitem" aria-haspopup="true">For Businesses</a>
+          <ul class="dropdown" aria-label="For Businesses submenu">
+            <li><a href="#">Business Licenses</a></li>
+            <li><a href="#">Zoning &amp; Land Use</a></li>
+            <li><a href="#">Economic Development</a></li>
+            <li><a href="#">Contractor Resources</a></li>
+            <li><a href="#">Tax Information</a></li>
+          </ul>
+        </li>
+        <li role="none">
+          <a href="contact.html" role="menuitem">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main-content">
+
+    <section class="slideshow" aria-label="Featured photos of Macon County">
+      <div class="slideshow-track" id="slideshowTrack">
+        <div class="slide" role="group" aria-label="Slide 1 of 3">
+          <img src="images/waterfall.jpg" alt="Beautiful waterfall in the mountains of Macon County, North Carolina">
+          <div class="slide-caption">
+            <h2>Welcome to Macon County, NC</h2>
+            <p>Serving our citizens since 1828 — Franklin, Highlands, Nantahala, and Otto</p>
+          </div>
+        </div>
+        <div class="slide" role="group" aria-label="Slide 2 of 3">
+          <img src="images/mountain-sunset.jpg" alt="Scenic mountain landscape of Western North Carolina">
+          <div class="slide-caption">
+            <h2>A Great Place to Live, Work &amp; Visit</h2>
+            <p>Nestled in the Blue Ridge Mountains — one of North Carolina's most beautiful counties</p>
+          </div>
+        </div>
+        <div class="slide" role="group" aria-label="Slide 3 of 3">
+          <img src="images/government-building.jpg" alt="North Carolina government building">
+          <div class="slide-caption">
+            <h2>Community-Centered Government</h2>
+            <p>Your county government working for you every day</p>
+          </div>
+        </div>
+      </div>
+      <button class="slide-prev" id="slidePrev" aria-label="Previous slide">&#8249;</button>
+      <button class="slide-next" id="slideNext" aria-label="Next slide">&#8250;</button>
+      <div class="slideshow-controls" role="group" aria-label="Slideshow controls">
+        <button class="slide-dot active" id="dot0" aria-label="Go to slide 1" aria-pressed="true"></button>
+        <button class="slide-dot" id="dot1" aria-label="Go to slide 2" aria-pressed="false"></button>
+        <button class="slide-dot" id="dot2" aria-label="Go to slide 3" aria-pressed="false"></button>
+      </div>
+    </section>
+
+    <section class="quick-links" aria-labelledby="quick-links-heading">
+      <h2 id="quick-links-heading">Quick Links</h2>
+      <div class="quick-links-grid">
+        <a href="#" class="quick-link-item">
+          <div class="quick-link-icon" aria-hidden="true">💰</div>
+          <span class="quick-link-label">Pay Taxes</span>
+        </a>
+        <a href="#" class="quick-link-item">
+          <div class="quick-link-icon" aria-hidden="true">📄</div>
+          <span class="quick-link-label">Forms &amp; Docs</span>
+        </a>
+        <a href="#" class="quick-link-item">
+          <div class="quick-link-icon" aria-hidden="true">🗺️</div>
+          <span class="quick-link-label">GIS Maps</span>
+        </a>
+        <a href="#" class="quick-link-item">
+          <div class="quick-link-icon" aria-hidden="true">💼</div>
+          <span class="quick-link-label">Job Openings</span>
+        </a>
+        <a href="public-safety.html#sheriff" class="quick-link-item">
+          <div class="quick-link-icon" aria-hidden="true">🚔</div>
+          <span class="quick-link-label">Sheriff</span>
+        </a>
+        <a href="agencies.html#health" class="quick-link-item">
+          <div class="quick-link-icon" aria-hidden="true">🏥</div>
+          <span class="quick-link-label">Health Dept</span>
+        </a>
+        <a href="agencies.html#deeds" class="quick-link-item">
+          <div class="quick-link-icon" aria-hidden="true">📜</div>
+          <span class="quick-link-label">Register of Deeds</span>
+        </a>
+        <a href="contact.html" class="quick-link-item">
+          <div class="quick-link-icon" aria-hidden="true">✉️</div>
+          <span class="quick-link-label">Contact Us</span>
+        </a>
+      </div>
+    </section>
+
+    <div class="home-bottom">
+      <section class="news-section" aria-labelledby="news-heading">
+        <h2 id="news-heading">Latest News &amp; Announcements</h2>
+        <div class="news-item">
+          <p class="news-date">April 15, 2026</p>
+          <h3>Board of Commissioners Meeting — April 22, 2026</h3>
+          <p>The Macon County Board of Commissioners will hold their regular monthly meeting on Tuesday, April 22 at 6:00 PM in the Commissioner's Boardroom, 5 West Main Street, Franklin.</p>
+        </div>
+        <div class="news-item">
+          <p class="news-date">April 10, 2026</p>
+          <h3>Spring Household Hazardous Waste Collection Event</h3>
+          <p>Macon County Solid Waste will host a free household hazardous waste collection event on Saturday, May 3, 2026 from 8:00 AM – 12:00 PM at the Macon County Maintenance Facility.</p>
+        </div>
+        <div class="news-item">
+          <p class="news-date">April 5, 2026</p>
+          <h3>Macon County Parks &amp; Recreation Summer Programs Now Open</h3>
+          <p>Registration is now open for Summer 2026 recreation programs for youth and adults. Visit the Parks &amp; Recreation office or register online for camps, classes, and league sports.</p>
+        </div>
+        <a href="#" class="news-more">View all news and announcements →</a>
+      </section>
+
+      <section class="contact-panel" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact Macon County</h2>
+        <div class="contact-info-item">
+          <span class="icon" aria-hidden="true">📍</span>
+          <span>5 West Main Street<br>Franklin, NC 28734</span>
+        </div>
+        <div class="contact-info-item">
+          <span class="icon" aria-hidden="true">📞</span>
+          <a href="tel:+18283497509">(828) 349-7509</a>
+        </div>
+        <div class="contact-info-item">
+          <span class="icon" aria-hidden="true">📠</span>
+          <span>(828) 349-2400 (Fax)</span>
+        </div>
+        <div class="contact-info-item">
+          <span class="icon" aria-hidden="true">🕐</span>
+          <span>Mon – Fri: 8:30 AM – 5:00 PM<br>Closed on holidays</span>
+        </div>
+        <div class="contact-info-item">
+          <span class="icon" aria-hidden="true">✉️</span>
+          <a href="contact.html">Send us a message</a>
+        </div>
+        <br>
+        <a href="contact.html" class="btn btn-gold">Contact Form</a>
+      </section>
+    </div>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="images/seal.png" alt="Macon County Seal" class="footer-seal">
+        <div class="footer-brand-text">
+          <h3>Macon County, NC</h3>
+          <p>5 West Main Street, Franklin, NC 28734</p>
+          <p>(828) 349-7509</p>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Government</h4>
+        <ul>
+          <li><a href="government.html#commissioners">Board of Commissioners</a></li>
+          <li><a href="government.html#manager">County Manager</a></li>
+          <li><a href="government.html#budget">Budget &amp; Finance</a></li>
+          <li><a href="government.html#elections">Elections &amp; Voting</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="agencies.html#health">Health Department</a></li>
+          <li><a href="agencies.html#social">Social Services</a></li>
+          <li><a href="public-safety.html#sheriff">Sheriff's Office</a></li>
+          <li><a href="#">Pay Taxes Online</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Residents</h4>
+        <ul>
+          <li><a href="residents.html#parks">Parks &amp; Recreation</a></li>
+          <li><a href="residents.html#libraries">Libraries</a></li>
+          <li><a href="residents.html#senior">Senior Services</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Macon County, North Carolina. All rights reserved.</span>
+      <span>
+        <a href="#">Accessibility</a> &nbsp;|&nbsp;
+        <a href="#">Privacy Policy</a> &nbsp;|&nbsp;
+        <a href="#">Site Map</a>
+      </span>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('nav-menu');
+    hamburger.addEventListener('click', function () {
+      const isOpen = navMenu.classList.toggle('open');
+      hamburger.classList.toggle('open');
+      hamburger.setAttribute('aria-expanded', isOpen);
+    });
+    if (window.innerWidth < 900) {
+      document.querySelectorAll('.has-dropdown > a').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          if (window.innerWidth < 900) {
+            e.preventDefault();
+            const parent = link.closest('.has-dropdown');
+            parent.classList.toggle('dropdown-open');
+          }
+        });
+      });
+    }
+    const track = document.getElementById('slideshowTrack');
+    const dots = document.querySelectorAll('.slide-dot');
+    const totalSlides = 3;
+    let currentSlide = 0;
+    let autoPlay = setInterval(advance, 4500);
+    function goTo(index) {
+      currentSlide = (index + totalSlides) % totalSlides;
+      track.style.transform = 'translateX(-' + (currentSlide * (100 / totalSlides)) + '%)';
+      dots.forEach(function (dot, i) {
+        dot.classList.toggle('active', i === currentSlide);
+        dot.setAttribute('aria-pressed', i === currentSlide ? 'true' : 'false');
+      });
+    }
+    function advance() { goTo(currentSlide + 1); }
+    document.getElementById('slideNext').addEventListener('click', function () {
+      clearInterval(autoPlay); advance(); autoPlay = setInterval(advance, 4500);
+    });
+    document.getElementById('slidePrev').addEventListener('click', function () {
+      clearInterval(autoPlay); goTo(currentSlide - 1); autoPlay = setInterval(advance, 4500);
+    });
+    dots.forEach(function (dot, i) {
+      dot.addEventListener('click', function () {
+        clearInterval(autoPlay); goTo(i); autoPlay = setInterval(advance, 4500);
+      });
+    });
+  </script>
+
+</body>
+</html>

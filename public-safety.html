@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Macon County Public Safety departments including the Sheriff's Office, Emergency Management, Fire Services, EMS, and 911 Communications.">
+  <meta name="keywords" content="Macon County public safety, Sheriff, Emergency Management, Fire Services, EMS, 911, Franklin NC">
+  <meta name="author" content="Filiz Van Zandt, JS Web Designs">
+  <title>Public Safety | Macon County, North Carolina</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Emergency highlight style for this page */
+    .emergency-box {
+      background: #cc0000;
+      color: white;
+      border-radius: 4px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .emergency-box strong { font-size: 1.1rem; }
+  .emergency-box a { color: white; font-weight: 700; font-size: 1.3rem; }
+  .emergency-box p { margin: 0; font-size: 0.9rem; color: white; }
+  </style>
+      <!--
+  Photo Credits (Pexels - Free License):
+  waterfall.jpg — Beth Fitzpatrick / Pexels
+  mountain-sunset.jpg — Ken Jacobsen / Pexels
+  government-building.jpg — Andretti Brown / Pexels
+  park-trail.jpg — Brotman Photography / Pexels
+-->
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <img src="images/seal.png" alt="Macon County Seal, established 1828" class="header-seal">
+      <div class="header-text">
+        <a href="index.html" class="header-title">Macon County, North Carolina</a>
+        <p class="header-subtitle">Franklin • Highlands • Nantahala • Otto</p>
+        <a href="tel:+18283497509" class="header-phone">(828) 349-7509</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li class="has-dropdown">
+          <a href="government.html">Your Government</a>
+          <ul class="dropdown">
+            <li><a href="government.html#commissioners">Board of Commissioners</a></li>
+            <li><a href="government.html#manager">County Manager</a></li>
+            <li><a href="government.html#clerk">County Clerk</a></li>
+            <li><a href="government.html#budget">Budget &amp; Finance</a></li>
+            <li><a href="government.html#elections">Elections &amp; Voting</a></li>
+            <li><a href="government.html#attorney">County Attorney</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="agencies.html">County Agencies</a>
+          <ul class="dropdown">
+            <li><a href="agencies.html#health">Health Department</a></li>
+            <li><a href="agencies.html#social">Social Services</a></li>
+            <li><a href="agencies.html#deeds">Register of Deeds</a></li>
+            <li><a href="agencies.html#tax">Tax Administration</a></li>
+            <li><a href="agencies.html#planning">Planning &amp; Development</a></li>
+            <li><a href="agencies.html#animal">Animal Services</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="public-safety.html" class="active" aria-current="page">Public Safety</a>
+          <ul class="dropdown">
+            <li><a href="#sheriff">Sheriff's Office</a></li>
+            <li><a href="#emergency">Emergency Management</a></li>
+            <li><a href="#fire">Fire Services</a></li>
+            <li><a href="#ems">EMS / Emergency Medical</a></li>
+            <li><a href="#911">911 Communications</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="#">Online Services</a>
+          <ul class="dropdown">
+            <li><a href="#">Pay Taxes Online</a></li>
+            <li><a href="#">Forms &amp; Documents</a></li>
+            <li><a href="#">GIS Maps</a></li>
+            <li><a href="#">Job Opportunities</a></li>
+            <li><a href="#">Public Notices</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="residents.html">For Residents</a>
+          <ul class="dropdown">
+            <li><a href="residents.html#parks">Parks &amp; Recreation</a></li>
+            <li><a href="residents.html#libraries">Libraries</a></li>
+            <li><a href="residents.html#senior">Senior Services</a></li>
+            <li><a href="residents.html#waste">Solid Waste &amp; Recycling</a></li>
+            <li><a href="residents.html#community">Community Resources</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="#">For Businesses</a>
+          <ul class="dropdown">
+            <li><a href="#">Business Licenses</a></li>
+            <li><a href="#">Zoning &amp; Land Use</a></li>
+            <li><a href="#">Economic Development</a></li>
+            <li><a href="#">Contractor Resources</a></li>
+            <li><a href="#">Tax Information</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Page Banner -->
+  <div class="page-banner">
+    <img src="https://picsum.photos/seed/publicsafety/1200/400" alt="Macon County public safety personnel protecting the community">
+    <div class="page-banner-overlay">
+      <h1>Public Safety</h1>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <div class="page-layout">
+
+      <aside class="sidebar" aria-label="Section navigation">
+        <h3>In This Section</h3>
+        <ul class="sidebar-links">
+          <li><a href="#sheriff">Sheriff's Office</a></li>
+          <li><a href="#emergency">Emergency Management</a></li>
+          <li><a href="#fire">Fire Services</a></li>
+          <li><a href="#ems">EMS / Emergency Medical</a></li>
+          <li><a href="#911">911 Communications</a></li>
+        </ul>
+        <h3>Emergency Contacts</h3>
+        <div class="sidebar-contact">
+          <p><strong>Emergency: </strong><a href="tel:911">Call 911</a></p>
+          <p><strong>Non-Emergency:</strong><br><a href="tel:+18283494911">(828) 349-4911</a></p>
+          <p><strong>Sheriff's Office:</strong><br><a href="tel:+18283492000">(828) 349-2000</a></p>
+          <p><strong>EMS:</strong><br><a href="tel:+18283492500">(828) 349-2500</a></p>
+        </div>
+      </aside>
+
+      <article class="page-main">
+
+        <!-- Emergency Notice -->
+        <div class="emergency-box" role="alert" aria-label="Emergency information">
+          <span style="font-size:2rem;" aria-hidden="true">🚨</span>
+          <div>
+            <strong>In case of emergency, always call 911</strong>
+            <p>For non-emergency matters, contact the Macon County Sheriff at <a href="tel:+18283492000">(828) 349-2000</a></p>
+          </div>
+        </div>
+
+        <p>Macon County is proud of the dedicated public safety professionals who protect and serve our community around the clock. Our public safety departments work together to provide emergency response, law enforcement, fire protection, and emergency medical services to all residents and visitors.</p>
+
+        <h2 id="sheriff">Sheriff's Office</h2>
+        <p>The Macon County Sheriff's Office is the primary law enforcement agency for Macon County. The Sheriff is elected by county voters and oversees patrol operations, investigations, the county detention center, and court services.</p>
+        <ul>
+          <li>24/7 law enforcement patrol throughout the county</li>
+          <li>Criminal investigations and crime prevention programs</li>
+          <li>Macon County Detention Center operations</li>
+          <li>Court security and civil process serving</li>
+          <li>School Resource Officer program</li>
+        </ul>
+        <p><strong>Non-Emergency:</strong> <a href="tel:+18283492000">(828) 349-2000</a> &nbsp;|&nbsp; <strong>Address:</strong> 5 West Main Street, Franklin, NC 28734</p>
+
+        <hr class="section-divider">
+
+        <h2 id="emergency">Emergency Management</h2>
+        <p>The Macon County Office of Emergency Management coordinates preparedness, response, recovery, and mitigation activities for natural and man-made disasters. The office maintains the county's Emergency Operations Plan and coordinates with state and federal agencies.</p>
+        <ul>
+          <li>Disaster preparedness planning and public education</li>
+          <li>Emergency Operations Center (EOC) activation and coordination</li>
+          <li>Coordination with NCEM, FEMA, and local agencies</li>
+          <li>Hazard mitigation planning</li>
+          <li>Alert and warning system management</li>
+        </ul>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        <a href="#" class="btn btn-primary">Emergency Preparedness Resources</a>
+
+        <hr class="section-divider">
+
+        <h2 id="fire">Fire Services</h2>
+        <p>Macon County is served by multiple volunteer fire departments providing fire suppression, rescue, and fire prevention services throughout the county. The county supports and coordinates these departments through the Macon County Fire Marshal's Office.</p>
+
+        <div class="table-wrap">
+          <table class="data-table" aria-label="Macon County fire departments">
+            <thead>
+              <tr>
+                <th scope="col">Department</th>
+                <th scope="col">Area Served</th>
+                <th scope="col">Phone</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Franklin Fire Department</td><td>Franklin / Iotla</td><td>(828) 524-2151</td></tr>
+              <tr><td>Highlands Fire Department</td><td>Highlands area</td><td>(828) 526-3521</td></tr>
+              <tr><td>Nantahala Fire Department</td><td>Nantahala area</td><td>(828) 321-2121</td></tr>
+              <tr><td>Otto Fire Department</td><td>Otto / Cartoogechaye</td><td>(828) 349-0000</td></tr>
+              <tr><td>Burningtown Fire Department</td><td>Burningtown area</td><td>(828) 369-0000</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <hr class="section-divider">
+
+        <h2 id="ems">EMS / Emergency Medical Services</h2>
+        <p>Macon County EMS provides advanced life support emergency medical services to all residents of Macon County 24 hours a day, 7 days a week. Our paramedics and EMTs are trained to the highest standards to provide life-saving care.</p>
+        <ul>
+          <li>Advanced Life Support (ALS) emergency response</li>
+          <li>Inter-facility medical transport</li>
+          <li>Community paramedicine programs</li>
+          <li>CPR and first aid training for the public</li>
+        </ul>
+        <p><strong>EMS Administration:</strong> <a href="tel:+18283492500">(828) 349-2500</a></p>
+
+        <hr class="section-divider">
+
+        <h2 id="911">911 Communications</h2>
+        <p>The Macon County 911 Communications Center is the public safety answering point (PSAP) for all emergency calls in Macon County. Dispatchers are available 24/7 to coordinate emergency responses from law enforcement, fire, and EMS.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. The center handles thousands of emergency and non-emergency calls each year and coordinates response with all public safety agencies.</p>
+        <p><strong>Address:</strong> 5 West Main Street, Franklin, NC 28734<br>
+        <strong>Non-Emergency:</strong> <a href="tel:+18283494911">(828) 349-4911</a></p>
+
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="images/seal.png" alt="Macon County Seal" class="footer-seal">
+        <div class="footer-brand-text">
+          <h3>Macon County, NC</h3>
+          <p>5 West Main Street, Franklin, NC 28734</p>
+          <p>(828) 349-7509</p>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Government</h4>
+        <ul>
+          <li><a href="government.html#commissioners">Board of Commissioners</a></li>
+          <li><a href="government.html#manager">County Manager</a></li>
+          <li><a href="government.html#budget">Budget &amp; Finance</a></li>
+          <li><a href="government.html#elections">Elections &amp; Voting</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="agencies.html#health">Health Department</a></li>
+          <li><a href="agencies.html#social">Social Services</a></li>
+          <li><a href="#sheriff">Sheriff's Office</a></li>
+          <li><a href="#">Pay Taxes Online</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Residents</h4>
+        <ul>
+          <li><a href="residents.html#parks">Parks &amp; Recreation</a></li>
+          <li><a href="residents.html#libraries">Libraries</a></li>
+          <li><a href="residents.html#senior">Senior Services</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Macon County, North Carolina. All rights reserved.</span>
+      <span><a href="#">Accessibility</a> &nbsp;|&nbsp; <a href="#">Privacy Policy</a> &nbsp;|&nbsp; <a href="#">Site Map</a></span>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('nav-menu');
+    hamburger.addEventListener('click', function () {
+      const isOpen = navMenu.classList.toggle('open');
+      hamburger.classList.toggle('open');
+      hamburger.setAttribute('aria-expanded', isOpen);
+    });
+    if (window.innerWidth < 900) {
+      document.querySelectorAll('.has-dropdown > a').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          if (window.innerWidth < 900) {
+            e.preventDefault();
+            link.closest('.has-dropdown').classList.toggle('dropdown-open');
+          }
+        });
+      });
+    }
+  </script>
+</body>
+</html>

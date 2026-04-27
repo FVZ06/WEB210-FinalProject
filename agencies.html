@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Macon County's departments and agencies including the Health Department, Social Services, Register of Deeds, Tax Administration, and more.">
+  <meta name="keywords" content="Macon County agencies, Health Department, Social Services, Register of Deeds, Tax Administration, Franklin NC">
+  <meta name="author" content="Filiz Van Zandt, JS Web Designs">
+  <title>County Agencies | Macon County, North Carolina</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <!--
+  Photo Credits (Pexels - Free License):
+  waterfall.jpg — Beth Fitzpatrick / Pexels
+  mountain-sunset.jpg — Ken Jacobsen / Pexels
+  government-building.jpg — Andretti Brown / Pexels
+  park-trail.jpg — Brotman Photography / Pexels
+-->
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <img src="images/seal.png" alt="Macon County Seal, established 1828" class="header-seal">
+      <div class="header-text">
+        <a href="index.html" class="header-title">Macon County, North Carolina</a>
+        <p class="header-subtitle">Franklin • Highlands • Nantahala • Otto</p>
+        <a href="tel:+18283497509" class="header-phone">(828) 349-7509</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li class="has-dropdown">
+          <a href="government.html">Your Government</a>
+          <ul class="dropdown">
+            <li><a href="government.html#commissioners">Board of Commissioners</a></li>
+            <li><a href="government.html#manager">County Manager</a></li>
+            <li><a href="government.html#clerk">County Clerk</a></li>
+            <li><a href="government.html#budget">Budget &amp; Finance</a></li>
+            <li><a href="government.html#elections">Elections &amp; Voting</a></li>
+            <li><a href="government.html#attorney">County Attorney</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="agencies.html" class="active" aria-current="page">County Agencies</a>
+          <ul class="dropdown">
+            <li><a href="#health">Health Department</a></li>
+            <li><a href="#social">Social Services</a></li>
+            <li><a href="#deeds">Register of Deeds</a></li>
+            <li><a href="#tax">Tax Administration</a></li>
+            <li><a href="#planning">Planning &amp; Development</a></li>
+            <li><a href="#animal">Animal Services</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="public-safety.html">Public Safety</a>
+          <ul class="dropdown">
+            <li><a href="public-safety.html#sheriff">Sheriff's Office</a></li>
+            <li><a href="public-safety.html#emergency">Emergency Management</a></li>
+            <li><a href="public-safety.html#fire">Fire Services</a></li>
+            <li><a href="public-safety.html#ems">EMS / Emergency Medical</a></li>
+            <li><a href="public-safety.html#911">911 Communications</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="#">Online Services</a>
+          <ul class="dropdown">
+            <li><a href="#">Pay Taxes Online</a></li>
+            <li><a href="#">Forms &amp; Documents</a></li>
+            <li><a href="#">GIS Maps</a></li>
+            <li><a href="#">Job Opportunities</a></li>
+            <li><a href="#">Public Notices</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="residents.html">For Residents</a>
+          <ul class="dropdown">
+            <li><a href="residents.html#parks">Parks &amp; Recreation</a></li>
+            <li><a href="residents.html#libraries">Libraries</a></li>
+            <li><a href="residents.html#senior">Senior Services</a></li>
+            <li><a href="residents.html#waste">Solid Waste &amp; Recycling</a></li>
+            <li><a href="residents.html#community">Community Resources</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="#">For Businesses</a>
+          <ul class="dropdown">
+            <li><a href="#">Business Licenses</a></li>
+            <li><a href="#">Zoning &amp; Land Use</a></li>
+            <li><a href="#">Economic Development</a></li>
+            <li><a href="#">Contractor Resources</a></li>
+            <li><a href="#">Tax Information</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Page Banner -->
+  <div class="page-banner" role="img" aria-label="County agency offices serving Macon County residents">
+    <img src="https://picsum.photos/seed/agencies-banner/1200/400" alt="County office building serving the community">
+    <div class="page-banner-overlay">
+      <h1>County Agencies</h1>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <div class="page-layout">
+
+      <aside class="sidebar" aria-label="Section navigation">
+        <h3>In This Section</h3>
+        <ul class="sidebar-links">
+          <li><a href="#health">Health Department</a></li>
+          <li><a href="#social">Social Services</a></li>
+          <li><a href="#deeds">Register of Deeds</a></li>
+          <li><a href="#tax">Tax Administration</a></li>
+          <li><a href="#planning">Planning &amp; Development</a></li>
+          <li><a href="#animal">Animal Services</a></li>
+        </ul>
+        <h3>General Info</h3>
+        <div class="sidebar-contact">
+          <p><strong>County Offices</strong></p>
+          <p>5 West Main Street<br>Franklin, NC 28734</p>
+          <p>Phone: <a href="tel:+18283497509">(828) 349-7509</a></p>
+          <p>Hours: Mon–Fri<br>8:30 AM – 5:00 PM</p>
+          <br>
+          <a href="contact.html" class="btn btn-primary" style="width:100%; display:block; text-align:center;">Contact Us</a>
+        </div>
+      </aside>
+
+      <article class="page-main">
+
+        <p>Macon County operates a range of agencies and departments that provide essential services to our residents. Each agency is staffed by dedicated professionals committed to the well-being of our community. Click on any department below to learn more.</p>
+
+        <!-- Agency Cards Grid -->
+        <div class="card-grid" style="margin-top:1.5rem;">
+
+          <div class="card" id="health">
+            <h3>🏥 Health Department</h3>
+            <p>The Macon County Public Health Department promotes and protects the health of all county residents through disease prevention, health education, and environmental health services.</p>
+            <p><strong>Phone:</strong> (828) 349-2081<br>
+            <strong>Location:</strong> 1830 Lakeside Drive, Franklin</p>
+            <a href="#">Learn More →</a>
+          </div>
+
+          <div class="card" id="social">
+            <h3>🤝 Social Services (DSS)</h3>
+            <p>The Department of Social Services provides assistance programs and protective services for children, adults, and families in need throughout Macon County.</p>
+            <p><strong>Phone:</strong> (828) 349-2121<br>
+            <strong>Location:</strong> 1832 Lakeside Drive, Franklin</p>
+            <a href="#">Learn More →</a>
+          </div>
+
+          <div class="card" id="deeds">
+            <h3>📜 Register of Deeds</h3>
+            <p>The Register of Deeds office records and maintains all land records, deeds, plats, marriage licenses, and other legal documents for Macon County.</p>
+            <p><strong>Phone:</strong> (828) 349-2025<br>
+            <strong>Location:</strong> 5 West Main Street, Franklin</p>
+            <a href="#">Learn More →</a>
+          </div>
+
+          <div class="card" id="tax">
+            <h3>💵 Tax Administration</h3>
+            <p>The Tax Administration office is responsible for the listing, appraisal, and assessment of all property in Macon County and the collection of county property taxes.</p>
+            <p><strong>Phone:</strong> (828) 349-2148<br>
+            <strong>Location:</strong> 5 West Main Street, Franklin</p>
+            <a href="#">Learn More →</a>
+          </div>
+
+          <div class="card" id="planning">
+            <h3>🏗️ Planning &amp; Development</h3>
+            <p>Planning &amp; Development administers land use regulations, building permits, zoning ordinances, and long-range comprehensive planning for Macon County.</p>
+            <p><strong>Phone:</strong> (828) 349-2065<br>
+            <strong>Location:</strong> 5 West Main Street, Franklin</p>
+            <a href="#">Learn More →</a>
+          </div>
+
+          <div class="card" id="animal">
+            <h3>🐾 Animal Services</h3>
+            <p>Macon County Animal Services enforces animal control ordinances, operates the county animal shelter, and promotes responsible pet ownership through education and licensing.</p>
+            <p><strong>Phone:</strong> (828) 349-2162<br>
+            <strong>Location:</strong> 838 Sloan Road, Franklin</p>
+            <a href="#">Learn More →</a>
+          </div>
+
+        </div>
+
+        <hr class="section-divider">
+        <h2>Agency Hours of Operation</h2>
+        <div class="table-wrap">
+          <table class="data-table" aria-label="County agency hours of operation">
+            <thead>
+              <tr>
+                <th scope="col">Department</th>
+                <th scope="col">Monday – Friday</th>
+                <th scope="col">Saturday</th>
+                <th scope="col">Phone</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Health Department</td>
+                <td>8:30 AM – 5:00 PM</td>
+                <td>Closed</td>
+                <td>(828) 349-2081</td>
+              </tr>
+              <tr>
+                <td>Social Services (DSS)</td>
+                <td>8:30 AM – 5:00 PM</td>
+                <td>Closed</td>
+                <td>(828) 349-2121</td>
+              </tr>
+              <tr>
+                <td>Register of Deeds</td>
+                <td>8:30 AM – 5:00 PM</td>
+                <td>Closed</td>
+                <td>(828) 349-2025</td>
+              </tr>
+              <tr>
+                <td>Tax Administration</td>
+                <td>8:30 AM – 5:00 PM</td>
+                <td>Closed</td>
+                <td>(828) 349-2148</td>
+              </tr>
+              <tr>
+                <td>Planning &amp; Development</td>
+                <td>8:30 AM – 5:00 PM</td>
+                <td>Closed</td>
+                <td>(828) 349-2065</td>
+              </tr>
+              <tr>
+                <td>Animal Services</td>
+                <td>9:00 AM – 4:30 PM</td>
+                <td>10:00 AM – 2:00 PM</td>
+                <td>(828) 349-2162</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="images/seal.png" alt="Macon County Seal" class="footer-seal">
+        <div class="footer-brand-text">
+          <h3>Macon County, NC</h3>
+          <p>5 West Main Street, Franklin, NC 28734</p>
+          <p>(828) 349-7509</p>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Government</h4>
+        <ul>
+          <li><a href="government.html#commissioners">Board of Commissioners</a></li>
+          <li><a href="government.html#manager">County Manager</a></li>
+          <li><a href="government.html#budget">Budget &amp; Finance</a></li>
+          <li><a href="government.html#elections">Elections &amp; Voting</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#health">Health Department</a></li>
+          <li><a href="#social">Social Services</a></li>
+          <li><a href="public-safety.html#sheriff">Sheriff's Office</a></li>
+          <li><a href="#">Pay Taxes Online</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Residents</h4>
+        <ul>
+          <li><a href="residents.html#parks">Parks &amp; Recreation</a></li>
+          <li><a href="residents.html#libraries">Libraries</a></li>
+          <li><a href="residents.html#senior">Senior Services</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Macon County, North Carolina. All rights reserved.</span>
+      <span><a href="#">Accessibility</a> &nbsp;|&nbsp; <a href="#">Privacy Policy</a> &nbsp;|&nbsp; <a href="#">Site Map</a></span>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('nav-menu');
+    hamburger.addEventListener('click', function () {
+      const isOpen = navMenu.classList.toggle('open');
+      hamburger.classList.toggle('open');
+      hamburger.setAttribute('aria-expanded', isOpen);
+    });
+    if (window.innerWidth < 900) {
+      document.querySelectorAll('.has-dropdown > a').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          if (window.innerWidth < 900) {
+            e.preventDefault();
+            link.closest('.has-dropdown').classList.toggle('dropdown-open');
+          }
+        });
+      });
+    }
+  </script>
+</body>
+</html>
